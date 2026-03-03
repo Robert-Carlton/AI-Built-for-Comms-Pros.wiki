@@ -4,6 +4,7 @@
 * [PR Tools Tasks](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/PR-Tools-Tasks)
 * [Why PR Tools exists...](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Why-PR-Tools%3F-A-bit-of-philosophy...)
 * [How to install the PR Tools plugin](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/How-to-Install-PR-Tools)
+* [Understand the Claude Cowork & PR Tools User Interface](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Understanding-the-Claude-Cowork-and-PR-Tools-User-Interface)
 * [Getting Started](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Getting-Started)
 * [Entering PR Tools Commands](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Entering-PR-tools-commands)
 * [The 10 PR Tools commands](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/The-10-PR-Tools-Commands)
