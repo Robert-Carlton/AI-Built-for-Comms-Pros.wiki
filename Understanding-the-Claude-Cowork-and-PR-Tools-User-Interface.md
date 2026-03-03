@@ -1,6 +1,9 @@
 # Understanding the Cowork Interface #
 If you're coming from regular Claude chat — or from any other AI tool — Cowork looks familiar but works differently. This page explains the key interface elements so you know what you're looking at and what each part does before you run your first PR campaign.
 
+The main areas of the user interface are highlighted in the image below.
+[Claude and PR Tools User Interface]()
+
 ## The Three Tabs
 When you open Claude Desktop, you'll see three tabs at the top of the window:
 
