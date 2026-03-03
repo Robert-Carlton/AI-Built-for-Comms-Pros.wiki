@@ -3,7 +3,7 @@ If you're coming from regular Claude chat — or from any other AI tool — Cowo
 
 The main areas of the user interface are highlighted in the image below.
 
-[Claude and PR Tools User Interface](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/blob/main/assets/PRToolsInterface.jpg)
+![Claude and PR Tools User Interface](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/blob/main/assets/PRToolsInterface.jpg)
 
 ## The Three Tabs
 When you open Claude Desktop, you'll see three tabs at the top of the window:
