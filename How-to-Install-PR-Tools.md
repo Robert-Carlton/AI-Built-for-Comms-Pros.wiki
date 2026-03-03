@@ -4,4 +4,4 @@ To install the Claude Cowork PR Tools plugin you will need:
 
 Here's a short video to walk you through install the PR Tools plugin in the Claude Desktop App.
 
-[PR Tools Installation from Zip File](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/blob/main/assets/PR%20Tools%20Installation%20From%20Zip%20File.gif)
+![PR Tools Installation from Zip File](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/blob/main/assets/PR%20Tools%20Installation%20From%20Zip%20File.gif)
