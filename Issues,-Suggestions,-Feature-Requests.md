@@ -1,5 +1,5 @@
 How to Request Features
-Open an issue on the GitHub repository with:
+Open an issue on the [PR Tools GitHub repository](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/issues) with:
 
 What you're trying to do
 What the plugin currently does (or doesn't do) in that situation
