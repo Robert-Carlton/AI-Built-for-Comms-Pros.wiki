@@ -12,4 +12,4 @@
 * [Customizing PR Tools for Your Organization or Client](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Customizing-PR-Tools-for-Your-Organization-or-Client)
 * [FAQs](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/PR-Tools-FAQs%E2%80%902)
 * [PR Tools Roadmap](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/PR-Tools-Roadmap)
-* 
+* [Issues, Suggestions, Feature Requests](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Issues,-Suggestions,-Feature-Requests)
