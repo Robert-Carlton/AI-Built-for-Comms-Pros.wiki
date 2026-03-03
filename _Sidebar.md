@@ -7,3 +7,4 @@
 * [Getting Started](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Getting-Started)
 * [The 10 PR Tools commands](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/The-10-PR-Tools-Commands)
 * [The Style Workflow: How PR Tools can learn your style](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/The-Style-Learning-Workflow:-How-to-have-PR-Tools-learn-your-style!)
+* [Building a Media List](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Building-A-Media-List)
