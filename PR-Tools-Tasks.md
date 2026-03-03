@@ -1,6 +1,6 @@
 Below are the current commands (aka "tasks") that can be completed by the PR Tools plugin.
 
-##assess-news-value##
+## assess-news-value ##
 Evaluates your announcement against 14 professional newsworthiness criteria before you commit to a campaign.
 
 Scores each dimension as High / Medium / Low with rationale, produces an overall Strong / Moderate / Weak rating, identifies your strongest angle, and flags anything that could undercut coverage. The 14 criteria cover Timeliness, Magnitude, Novelty, Proximity, Human Interest, Conflict, Prominence, Currency, Consequence, Actionability, Visual Potential, Exclusivity, Audience Relevance, and Source Credibility. If news value is weak, the plugin tells you what would strengthen it before you invest in writing or outreach.
