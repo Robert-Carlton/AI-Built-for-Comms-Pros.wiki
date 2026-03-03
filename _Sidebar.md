@@ -5,3 +5,4 @@
 * [Why PR Tools exists...](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Why-PR-Tools%3F-A-bit-of-philosophy...)
 * [How to install the PR Tools plugin](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/How-to-Install-PR-Tools)
 * [Getting Started](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Getting-Started)
+* [The 10 PR Tools commands](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/The-10-PR-Tools-Commands)
