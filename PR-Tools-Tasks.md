@@ -1,11 +1,11 @@
 Below are the current commands (aka "tasks") that can be completed by the PR Tools plugin.
 
-## assess-news-value of a press release ##
+## Assess news value of a press release ##
 Evaluates your announcement against 14 professional newsworthiness criteria before you commit to a campaign.
 
 Scores each dimension as High / Medium / Low with rationale, produces an overall Strong / Moderate / Weak rating, identifies your strongest angle, and flags anything that could undercut coverage. The 14 criteria cover Timeliness, Magnitude, Novelty, Proximity, Human Interest, Conflict, Prominence, Currency, Consequence, Actionability, Visual Potential, Exclusivity, Audience Relevance, and Source Credibility. If news value is weak, the plugin tells you what would strengthen it before you invest in writing or outreach.
 
-## competitive-scan your press release ##
+## Compare your press release to compentitors news ##
 Research comparable announcements, identify your unique position, and sharpen your angle before drafting.
 
 Scans the competitive landscape for similar announcements, identifies what has and hasn’t been covered in your space, surfaces defensible differentiators, and produces a positioning brief. Prevents you from pitching a story that’s already been told — or missing the angle that makes yours different.
