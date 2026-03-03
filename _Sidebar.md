@@ -10,3 +10,5 @@
 * [Building a Media List](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Building-A-Media-List)
 * [Pitch Quality Standards](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Pitch-Quality-Standards)
 * [Customizing PR Tools for Your Organization or Client](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Customizing-PR-Tools-for-Your-Organization-or-Client)
+* [FAQs](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/PR-Tools-FAQs%E2%80%902)
+* []
