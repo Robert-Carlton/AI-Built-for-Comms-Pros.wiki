@@ -2,8 +2,8 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>Privacy Policy</h1>
 <p><strong>PR Pitching Plugin for Claude Cowork</strong>
-<strong>Developer:</strong> [Your Name]
-<strong>Plugin Repository:</strong> https://github.com/yourusername/yourrepo
+<strong>Developer:</strong> Robert Carlton
+<strong>Plugin Repository:</strong> https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros
 <strong>Listed on:</strong> Anthropic Claude Plugin Marketplace (claude.com/plugins)
 <strong>Last updated:</strong> March 2026</p>
 <hr>
