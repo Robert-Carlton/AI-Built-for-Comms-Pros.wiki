@@ -7,7 +7,7 @@
 * [Understand the Claude Cowork & PR Tools User Interface](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Understanding-the-Claude-Cowork-and-PR-Tools-User-Interface)
 * [Getting Started](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Getting-Started)
 * [Entering PR Tools Commands](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Entering-PR-tools-commands)
-* [The 10 PR Tools commands](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/The-10-PR-Tools-Commands)
+* [The 10 PR Tools commands](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/The-tool-commands)
 * [The Style Workflow: How PR Tools can learn your style](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/The-Style-Learning-Workflow:-How-to-have-PR-Tools-learn-your-style!)
 * [Building a Media List](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Building-A-Media-List)
 * [Pitch Quality Standards](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Pitch-Quality-Standards)
