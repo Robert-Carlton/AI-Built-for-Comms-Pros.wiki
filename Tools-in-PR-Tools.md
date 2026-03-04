@@ -1,4 +1,4 @@
-Below are the current commands (aka "tasks") that can be completed by the PR Tools plugin.
+Below are the current tools in the PR Tools plugin.
 
 ## Assess news value of a press release ##
 Evaluates your announcement against 14 professional newsworthiness criteria before you commit to a campaign.
