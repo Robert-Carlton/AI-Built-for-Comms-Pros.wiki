@@ -111,6 +111,3 @@ Claude will carry these forward through the session. For standing messages that 
 Skill files are markdown. There's no compilation step, no restart required. Edit the file, save it, and the next session picks up the change automatically.
 
 The only thing to be careful about: don't delete section headers or restructure the files significantly. Claude uses the structure to navigate the content. You can add to any section freely — just don't remove the framework.
-
-
-s for scoring and analysis |
