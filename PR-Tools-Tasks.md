@@ -30,7 +30,7 @@ Generate and optimize email subject lines specifically for media pitches.
 
 Produces multiple subject line options per pitch, scores each against professional criteria (under 60 characters, specific not clever, no forbidden phrases), and explains the tradeoffs. The rule encoded here: a subject line that tells the journalist exactly what the story is outperforms a clever subject line every time.
 
-## Create pitching following sequences ##
+## Create pitching following-up sequences ##
 Draft follow-up sequences with correct timing and tone.
 
 Generates follow-up emails at the right intervals — first follow-up at 2–3 days, second at 4–5 days — with language calibrated to maintain relationship capital rather than burn it. Hard limit of 2 follow-ups per contact enforced. Follow-ups add new information or a different angle rather than simply restating the original pitch.
