@@ -1,4 +1,4 @@
-Below are the current tools in the PR Tools plugin.
+Below are the current tools in the PR Tools plugin. For more detail about each tool-inputs, what is actually does, and outputs-see this [page](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/The-10-PR-Tools-Commands).
 
 ## Assess news value of a press release ##
 Evaluates your announcement against 14 professional newsworthiness criteria before you commit to a campaign.
