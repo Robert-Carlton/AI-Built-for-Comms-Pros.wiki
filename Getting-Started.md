@@ -23,7 +23,7 @@ Once installed, slash commands are available by typing `/` in the Cowork input. 
 
 ---
 
-## Step 2 — Customize Your Org Context (Essential)
+## Step 2 — Customize Your Org Context (Important to get maximum value out of the plugin.)
 
 Before running anything, open `skills/pr-org-context/SKILL.md` in a text editor and fill in your organization's details:
 
