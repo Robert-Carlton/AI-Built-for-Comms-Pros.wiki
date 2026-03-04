@@ -13,7 +13,7 @@ You can be running your first campaign within 20 minutes of installation. Here's
 
 ## Step 1 — Install the Plugin
 
-1. Download or clone the [[repository](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros). In the right column, you'll see **RELEASES**, and **Latest Stable Release**. Click to download the .zip file to your PC.  Save it in a directory.
+1. Download or clone the [AI-Built-for-Comms-Pros](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros) repository. In the right column, you'll see **RELEASES**, and **Latest Stable Release**. Click to download the .zip file to your PC.  Save it in a directory.
 2. Open **Claude Desktop** and switch to the **Cowork** tab
 3. Click **Customize** in the left sidebar
 4. Click **Browse Plugins** → **Upload Custom Plugin**
