@@ -5,8 +5,6 @@
 <!-- PAGE 3: Getting-Started.md                                   -->
 <!-- ============================================================ -->
 
-# Getting Started
-
 You can be running your first campaign within 20 minutes of installation. Here's the fastest path.
 
 ---
