@@ -80,8 +80,8 @@ IP addresses | No | No | No
 <hr>
 <h2>Contact</h2>
 <p>For questions about this privacy policy or the plugin's data practices:</p>
-<p><strong>[Your Full Name]</strong>
-[your@email.com]
-[https://github.com/yourusername/yourrepo/issues]</p>
+<p><strong>Robert Carlton</strong>
+RMCmailbox3+PRTOOLS@gmail.com
+[[https://github.com/yourusername/yourrepo/issues]](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/issues)</p>
 <p>For questions about Claude Cowork's data practices generally, contact Anthropic at <a href="mailto:privacy@anthropic.com">privacy@anthropic.com</a>.</p></body></html><!--EndFragment-->
 </body>
