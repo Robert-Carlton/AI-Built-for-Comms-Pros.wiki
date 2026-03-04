@@ -56,7 +56,7 @@ Dedicated guidance for pitching newsletter authors, who have different preferenc
 
 ## How to Request Features
 
-Open an issue on the [[GitHub repository](https://github.com/yourusername/yourrepo/issues)](https://github.com/yourusername/yourrepo/issues) with:
+Open an issue on the [[GitHub repository Issues page](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/issues) with:
 - What you're trying to do
 - What the plugin currently does (or doesn't do) in that situation
 - What you'd want instead
@@ -69,6 +69,7 @@ Feature requests from active comms practitioners are prioritized. The plugin is 
 
 | Version | What Changed |
 |---|---|
+| 4.0.0 | Added privacy policy, updated manifest |
 | 3.0.0 | Full spec compliance, expanded criteria, expanded contact types, 13-dimension style extraction |
 | 2.0.0 | Claude-native architecture, removed Python dependencies, added `/learn-style` command |
 | 1.0.0 | Initial release — 10 skills, 10 commands, Python scripts for scoring and analysis |
