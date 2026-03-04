@@ -5,7 +5,7 @@
 <!-- PAGE 4: The-10-Commands.md                                   -->
 <!-- ============================================================ -->
 
-# The 10 Commands
+# Details about each tool, called "commands" in a Claude Desktop plugin,  and how to use them.
 
 
 
