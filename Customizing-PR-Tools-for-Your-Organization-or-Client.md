@@ -1,10 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body>&lt;!--
-  ALL 10 GITHUB WIKI PAGES
-  Each page is separated by a divider line showing the filename.
-  Copy each section into its own GitHub Wiki page using that filename.
---&gt;
+
 <!-- ============================================================ -->
 <!-- PAGE 8: Customizing-for-Your-Organization.md                 -->
 <!-- ============================================================ -->
