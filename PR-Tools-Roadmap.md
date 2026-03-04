@@ -56,7 +56,7 @@ Dedicated guidance for pitching newsletter authors, who have different preferenc
 
 ## How to Request Features
 
-Open an issue on the [[GitHub repository Issues page](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/issues) with:
+Open an issue on the [GitHub repository Issues page](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/issues) with:
 - What you're trying to do
 - What the plugin currently does (or doesn't do) in that situation
 - What you'd want instead
