@@ -7,7 +7,11 @@
 
 # The 10 Commands
 
+
+
 > PR Tools Commands are where the work gets done! Each command is triggered by you to ask PR Tools to complete a task. Learning how to use PR Tools commands is critical to getting the most out of PR Tools, and BEST of all, they are easy to activate...just type them or select one from the menu! Details about what each command does is shown below along with any outputs you should expect. 
+
+
 
 All commands are triggered by typing `/` in the Claude Cowork input. Your plugin commands appear prefixed with `pr-pitching:`.
 
