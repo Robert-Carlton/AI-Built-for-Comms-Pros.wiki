@@ -11,11 +11,9 @@
 
 
 > Did you know PR Tools can actually learn your writing and formatting style? Well, it can! And this can drive consistency across releases and campaigns.
-* Cool trick #1:  Work with multiple clients as an independant consultant or agency? PR Tools can create a comprehensive style template for each.
- 
-* Cool trick #2:  You just won a new client, but they have years of press releases in their archive. Let's PR Tool's style learning capabilities learn from the archive and provide you insights! Just add a few of their past releases and presto! 
-
-* Cool trick #3: You run a large communications department with teams spread geographically or across business unit, so enforcing consistency is hit-or-miss! Let PR Tool's style learning capabilities help you create a consistent style guide for your teams! 
+>* Cool trick #1:  Work with multiple clients as an independant consultant or agency? PR Tools can create a comprehensive style template for each.
+>* Cool trick #2:  You just won a new client, but they have years of press releases in their archive. Let's PR Tool's style learning capabilities learn from the archive and provide you insights! Just add a few of their past releases and presto! 
+>* Cool trick #3: You run a large communications department with teams spread geographically or across business unit, so enforcing consistency is hit-or-miss! Let PR Tool's style learning capabilities help you create a consistent style guide for your teams! 
 
 One of the most distinctive features of the plugin is its ability to learn your organization's writing style from historical press releases — and apply it automatically to every future draft.
 
