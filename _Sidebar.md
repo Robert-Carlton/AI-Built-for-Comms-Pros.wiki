@@ -32,7 +32,7 @@
 # Getting Help
 * [Issues, Suggestions, Feature Requests](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Issues,-Suggestions,-Feature-Requests)
 
-# PR Tool Roadmap
+# PR Tools Roadmap
 * [PR Tools Roadmap](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/PR-Tools-Roadmap)
 
 # Privacy
