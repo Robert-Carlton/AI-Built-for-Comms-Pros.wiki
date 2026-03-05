@@ -1,12 +1,27 @@
 # Wiki Contents #
+* [Home](Home)
+
 
 # About PR Tools
 ---
-* [Home](Home)
 * [What is PR Tools?](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/What-is-PR-Tools%3F)
 * [What are the tools in PR Tools?](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Tools-in-PR-Tools)
 * [Why PR Tools exists...](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Why-PR-Tools%3F-A-bit-of-philosophy...)
+
+# Installation
+---
 * [How to install the PR Tools plugin](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/How-to-Install-PR-Tools)
+
+# Getting Started 
+---
+
+
+# Using PR Tools
+---
+
+
+
+
 * [Understand the Claude Cowork & PR Tools User Interface](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Understanding-the-Claude-Cowork-and-PR-Tools-User-Interface)
 * [Getting Started](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Getting-Started)
 * [Entering PR Tools Commands](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Entering-PR-tools-commands)
