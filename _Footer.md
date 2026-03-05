@@ -1,1 +1,1 @@
-AI Tools Built for Comms Pros -- Claude Cowork PR Tools Plugin
+AI Tools Built for Comms Pros -- Claude Cowork PR Tools Plugin Wiki 
