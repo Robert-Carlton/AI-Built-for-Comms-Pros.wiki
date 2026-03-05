@@ -13,6 +13,7 @@
 # Getting Started 
 * [Understand the Claude Cowork & PR Tools User Interface](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Understanding-the-Claude-Cowork-and-PR-Tools-User-Interface)
 * [Getting Started](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Getting-Started)
+* [Running a campaign](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/Running-a-campaign)
 
 # Using PR Tools
 * [The 10 PR Tools commands](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/The-tool-commands)
