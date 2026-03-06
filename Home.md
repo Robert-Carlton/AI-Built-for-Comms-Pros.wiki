@@ -21,4 +21,4 @@ The plugin encodes hard-won expertise across the full PR campaign lifecycle. Wha
 
 PR Tools can even ["learn"](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/The-Style-Learning-Workflow:-How-to-have-PR-Tools-learn-your-style!) your writing and formatting style! And check out these [tips](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/The-Style-Learning-Workflow:-How-to-have-PR-Tools-learn-your-style!#pr-tools-tips-for-style-learning) for how PR Tools Style Learning capability can supercharge productivity for comms consultants, agencies and corporate comms teams!
 
-Check out the full toolset [tools](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/The-tool-commands) to enhance and streamline your workflow!
+Check out the full [toolset](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/wiki/The-tool-commands) to enhance and streamline your workflow!
