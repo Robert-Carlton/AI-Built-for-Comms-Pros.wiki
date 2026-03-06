@@ -1,4 +1,4 @@
-# How to Request Features
+# How to Request Features or Report Bugs
 Open an issue on the [PR Tools GitHub repository](https://github.com/Robert-Carlton/AI-Built-for-Comms-Pros/issues) with:
 
 * What you're trying to do
